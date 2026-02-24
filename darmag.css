@@ -1,0 +1,55 @@
+body {
+    background-color: snow;
+    color: rgb(153, 58, 30);
+    margin: 5px;
+    font-family: Arial, sans-serif;
+    
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    background-color: rgb(255, 0, 234);
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: rgb(112, 21, 64);
+}
+
+/* SECTIONS */
+section {
+    padding: 20px;
+    margin: 20px;
+}
+
+
+section #services {
+
+    text-align: unset;
+    background-color: aqua;
+}
+
+section #services li {
+    padding: 5px;
+}
+/* FOOTER */
+footer {
+    padding: 20px;
+    background-color: lightgray;
+    color: brown;
+    text-align: center;
+}
